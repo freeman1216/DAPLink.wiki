@@ -1,6 +1,6 @@
 Build DAPlink for ST-Link V2/V2-1, keep STs bl and boot straight to the application if repluged
 
-STs bootloader checks for a magic number in the last word of ROM and Daplink uses last kb of ROM for persistent settings
+STs bootloader checks for a magic number in the last word of ROM and Daplink uses last kb of ROM for persistent settings, so this fork shrinks the firmware to allow a magic number to be patched in and persist
 
 [This article has all the info](https://github.com/GMMan/st-link-hack/blob/master/paper/paper.md#main-function)
 
