@@ -34,5 +34,5 @@ stlink-tool -m projectfiles/make_gcc_arm/stlink_msd_if/build/stlink_msd_if.bin
 ```
 ### Usage
 Since the device with this setup no longer boots to the bootloader first there is two options to enter it
-1. Use the MSD version and create file "start_bl.act" in the root of DAPlinks virtual drive
+1. Use the MSD version and create file ```start_bl.act``` in the root of DAPlinks virtual drive
 2. Bump NRESET
