@@ -26,9 +26,9 @@ tools/progen_compile.py stlink_msd_if
 You need to use [this fork](https://codeberg.org/freeman1216/stlink-tool) to patch in the magic number
 Install then run
 ```bash
-stlink-tool projectfiles/make_gcc_arm/stlink_if/build/stlink_if.bin
+stlink-tool -m projectfiles/make_gcc_arm/stlink_if/build/stlink_if.bin
 ```
 Or if using the version with MSD
 ```bash
-stlink-tool projectfiles/make_gcc_arm/stlink_msd_if/build/stlink_msd_if.bin
+stlink-tool -m projectfiles/make_gcc_arm/stlink_msd_if/build/stlink_msd_if.bin
 ```
