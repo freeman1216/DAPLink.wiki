@@ -23,7 +23,7 @@ Or with
 tools/progen_compile.py stlink_msd_if
 ```
 ### Flashing
-You need to use [this fork](https://codeberg.org/freeman1216/stlink-tool) to patch in the magic number
+You need to use [this fork](https://codeberg.org/freeman1216/stlink-tool) of stlink-tool to patch in the magic number
 Install then run
 ```bash
 stlink-tool -m projectfiles/make_gcc_arm/stlink_if/build/stlink_if.bin
