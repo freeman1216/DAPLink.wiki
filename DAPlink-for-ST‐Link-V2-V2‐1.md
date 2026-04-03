@@ -13,7 +13,6 @@ virtualenv venv
 source venv/bin/activate
 pip install -r requirements.txt
 ```
-Make sure gcc is 10.3
 
 Compile version without MSD
 ```bash
