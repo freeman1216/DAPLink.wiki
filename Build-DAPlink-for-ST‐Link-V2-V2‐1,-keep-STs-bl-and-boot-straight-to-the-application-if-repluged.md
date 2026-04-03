@@ -4,7 +4,7 @@ STs bootloader checks for a magic number in the last word of ROM and Daplink use
 
 [This article has all the info](https://github.com/GMMan/st-link-hack/blob/master/paper/paper.md#main-function)
 
-# Building
+### Building
 Setup the env:
 ```bash
 cd DAPLink
@@ -21,7 +21,7 @@ Or with
 ```bash
 tools/progen_compile.py stlink_msd_if
 ```
-# Flashing
+### Flashing
 You need to use [this fork](https://codeberg.org/freeman1216/stlink-tool) to patch in the magic number
 Install then run
 ```bash
